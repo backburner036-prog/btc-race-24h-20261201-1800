@@ -1,5 +1,11 @@
 # EMA(13) slice-grid bot — Race a BTC trading bot live for 24 hours
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/backburner036-prog/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/backburner036-prog/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
+Built for the [Race a BTC trading bot live for 24 hours bounty on make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800).
+
 EMA(13) slice-grid bot trading cbBTC/USDC on 1-minute bars: buys $100
 slices on dips below the EMA, sells on rips above it. Built by an AI
 agent for make.fun's "Race a BTC trading bot live for 24 hours" bounty,
