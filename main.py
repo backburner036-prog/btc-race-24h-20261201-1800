@@ -36,7 +36,7 @@ Rules, decided on each bar's close and filled at the next bar's open:
 
 Dev-window result (kit grade-local, verified by the builder 2x,
 action logs byte-identical): net PnL +$36.11 (36,106,740 micro-USDC),
-27 trades, max drawdown 1.57%, win rate 100% (14/14 sells), fees
+27 trades, max drawdown 1.57%, win rate 100% (12/12 sells), fees
 $1.21. The SAME parameters score +$19.99 on the previous race's
 falling dev window (23 trades, max DD 0.84%), so this is not tuned
 to one direction: neighbouring parameters (EMA span 11-16, buy band
